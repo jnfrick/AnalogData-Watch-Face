@@ -1,0 +1,17 @@
+<properties>
+    <!-- 0 MilSub, 1 Submariner, 2 Seamaster, 3 Planet Ocean/NTTD, 4 Snowflake -->
+    <property id="FaceStyle" type="number">0</property>
+
+    <!-- 0 Theme default, 1 White, 2 Red, 3 Orange, 4 Blue, 5 Green -->
+    <property id="AccentColor" type="number">0</property>
+
+    <property id="ShowSeconds" type="boolean">true</property>
+
+    <!-- 0 Sun + Steps, 1 Five-day forecast, 2 None -->
+    <property id="BottomMode" type="number">0</property>
+
+    <property id="ShowWeatherTop" type="boolean">true</property>
+    <property id="ShowHR" type="boolean">true</property>
+    <property id="ShowMoon" type="boolean">true</property>
+    <property id="ShowDate" type="boolean">false</property>
+</properties>

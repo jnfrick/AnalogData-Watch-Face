@@ -1,0 +1,9 @@
+# AnalogData Dive - build configuration
+#
+# Standard single-target jungle. Sources and resources are shared across
+# every product in the manifest; the layout adapts to screen size at runtime.
+
+project.manifest = manifest.xml
+
+base.sourcePath = source
+base.resourcePath = resources

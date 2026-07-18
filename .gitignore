@@ -1,0 +1,12 @@
+# Connect IQ build artifacts
+bin/
+gen/
+.tmp/
+*.prg
+*.prg.debug.xml
+*.iq
+
+# Editor / OS
+.DS_Store
+*.swp
+.vscode/

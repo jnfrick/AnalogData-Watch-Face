@@ -1,0 +1,50 @@
+<settings>
+    <setting propertyKey="@Properties.FaceStyle" title="@Strings.SetFaceStyle">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.FaceMilSub</listEntry>
+            <listEntry value="1">@Strings.FaceSubmariner</listEntry>
+            <listEntry value="2">@Strings.FaceSeamaster</listEntry>
+            <listEntry value="3">@Strings.FacePlanetOcean</listEntry>
+            <listEntry value="4">@Strings.FaceSnowflake</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.AccentColor" title="@Strings.SetAccent">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.AccentTheme</listEntry>
+            <listEntry value="1">@Strings.AccentWhite</listEntry>
+            <listEntry value="2">@Strings.AccentRed</listEntry>
+            <listEntry value="3">@Strings.AccentOrange</listEntry>
+            <listEntry value="4">@Strings.AccentBlue</listEntry>
+            <listEntry value="5">@Strings.AccentGreen</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.BottomMode" title="@Strings.SetBottom">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.BottomSun</listEntry>
+            <listEntry value="1">@Strings.BottomForecast</listEntry>
+            <listEntry value="2">@Strings.BottomNone</listEntry>
+        </settingConfig>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowWeatherTop" title="@Strings.SetWeatherTop">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowHR" title="@Strings.SetHR">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowMoon" title="@Strings.SetMoon">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowDate" title="@Strings.SetDate">
+        <settingConfig type="boolean"/>
+    </setting>
+
+    <setting propertyKey="@Properties.ShowSeconds" title="@Strings.SetSeconds">
+        <settingConfig type="boolean"/>
+    </setting>
+</settings>

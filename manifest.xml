@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    AnalogData Dive - manifest
+    A single watch face install containing several selectable dive-watch faces.
+    Layout is resolution-independent, so the whole Fenix 6 family is supported
+    (add any additional product ids you own to the <iq:products> list below).
+-->
+<iq:manifest xmlns:iq="http://www.garmin.com/xml/connectiq" version="3">
+    <iq:application
+        entry="AnalogDataApp"
+        id="a5b63b31b8e241d9a72ee202ac288f52"
+        launcherIcon="@Drawables.LauncherIcon"
+        minApiLevel="3.2.0"
+        name="@Strings.AppName"
+        type="watchface">
+
+        <!-- Fenix 6 family. Layout scales to each screen size automatically. -->
+        <iq:products>
+            <iq:product id="fenix6"/>
+            <iq:product id="fenix6pro"/>
+            <iq:product id="fenix6s"/>
+            <iq:product id="fenix6spro"/>
+            <iq:product id="fenix6xpro"/>
+        </iq:products>
+
+        <!-- No special permissions are required:
+             - Weather uses the Toybox.Weather cache (no permission).
+             - Sunrise/sunset are computed locally from the weather
+               observation location, so Positioning is not needed. -->
+        <iq:permissions/>
+
+        <iq:languages>
+            <iq:language>eng</iq:language>
+        </iq:languages>
+    </iq:application>
+</iq:manifest>

@@ -1,0 +1,33 @@
+<strings>
+    <string id="AppName">AnalogData Dive</string>
+
+    <!-- Face style setting -->
+    <string id="SetFaceStyle">Watch Face Style</string>
+    <string id="FaceMilSub">MilSub (Military Diver)</string>
+    <string id="FaceSubmariner">Submariner (Mercedes hands)</string>
+    <string id="FaceSeamaster">Seamaster (Broadsword)</string>
+    <string id="FacePlanetOcean">Planet Ocean / NTTD</string>
+    <string id="FaceSnowflake">Snowflake Diver</string>
+
+    <!-- Accent color setting -->
+    <string id="SetAccent">Accent Color</string>
+    <string id="AccentTheme">Theme Default</string>
+    <string id="AccentWhite">White / Lume</string>
+    <string id="AccentRed">Red</string>
+    <string id="AccentOrange">Orange</string>
+    <string id="AccentBlue">Blue</string>
+    <string id="AccentGreen">Green</string>
+
+    <!-- Toggles -->
+    <string id="SetSeconds">Show Second Hand</string>
+    <string id="SetWeatherTop">Weather (top)</string>
+    <string id="SetHR">Heart Rate (right)</string>
+    <string id="SetMoon">Moon Phase (left)</string>
+    <string id="SetDate">Date</string>
+
+    <!-- Bottom complication -->
+    <string id="SetBottom">Bottom Complication</string>
+    <string id="BottomSun">Sunrise / Sunset + Steps</string>
+    <string id="BottomForecast">5-Day Forecast</string>
+    <string id="BottomNone">None</string>
+</strings>
